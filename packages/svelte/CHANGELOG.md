@@ -1,5 +1,11 @@
 # svelte
 
+## 5.56.8
+
+### Patch Changes
+
+- fix: preserve select selection when spread attributes omit value ([#18561](https://github.com/sveltejs/svelte/pull/18561))
+
 ## 5.56.7
 
 ### Patch Changes
